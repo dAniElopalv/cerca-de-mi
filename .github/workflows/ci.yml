@@ -1,0 +1,39 @@
+name: Calidad del MVP
+
+on:
+  pull_request:
+    branches: [main, develop, feature/configuracion-inicial, feature/mapa, feature/login]
+  push:
+    branches: [main, develop]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Tipos, calidad, pruebas y exportaciones
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CI: '1'
+      EXPO_NO_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Instalar dependencias reproducibles
+        run: npm ci
+      - name: Verificar tipos, código, formato y pruebas
+        run: npm run check
+      - name: Exportar web
+        run: npm run export:web
+      - name: Verificar el empaquetado de Android
+        run: npm run export:android

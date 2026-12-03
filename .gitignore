@@ -1,0 +1,59 @@
+# Dependencias y herramientas JavaScript
+node_modules/
+.expo/
+expo-env.d.ts
+.npm/
+.yarn/cache/
+.yarn/unplugged/
+*.tsbuildinfo
+
+# Compilaciones, pruebas y archivos generados
+dist/
+web-build/
+build/
+coverage/
+.firebase/
+.eas/
+android/
+ios/
+*.apk
+*.aab
+*.ipa
+
+# Variables locales; permitir únicamente ejemplos sin secretos
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Credenciales de servidor y de firma
+credentials.json
+service-account*.json
+serviceAccount*.json
+firebase-adminsdk*.json
+google-services.json
+GoogleService-Info.plist
+*.jks
+*.keystore
+*.p12
+*.p8
+*.pem
+*.key
+*.mobileprovision
+
+# Registros, editores y sistema operativo
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+
+# Utilidades locales de preparación
+.local-setup/
+.clerk/
+supabase/.temp/

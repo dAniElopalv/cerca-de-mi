@@ -1,0 +1,10 @@
+project_id = "cerca-de-mi"
+
+[auth.third_party.clerk]
+enabled = true
+domain = "nice-ram-6613.clerk.accounts.dev"
+
+[functions.nearby-places]
+# La función verifica el apikey publicable mediante @supabase/server.
+# Las claves sb_publishable_ no son JWT.
+verify_jwt = false

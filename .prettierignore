@@ -1,0 +1,9 @@
+node_modules/
+.expo/
+.local-setup/
+dist/
+coverage/
+.playwright-cli/
+package-lock.json
+# Conservar el documento fuente sin reformatearlo
+docs/MVP_App_Recomendacion_Lugares.md
