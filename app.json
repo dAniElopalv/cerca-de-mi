@@ -9,7 +9,7 @@
     "backgroundColor": "#F8F9F5",
     "icon": "./assets/images/icon.png",
     "android": {
-      "package": "com.juancv45f.cercademi",
+      "package": "com.daniel.cercademi",
       "versionCode": 4,
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
@@ -74,10 +74,11 @@
           "web": true
         }
       },
+      "mapsAndroidConfigured": false,
       "eas": {
-        "projectId": "c8a9ee36-2db5-40cf-bca8-06faf98734fe"
+        "projectId": "296e75b9-5f0c-4c61-a13a-8df3f6b4ea6e"
       }
     },
-    "owner": "juancv45f"
+    "owner": "danielalvarado"
   }
 }
